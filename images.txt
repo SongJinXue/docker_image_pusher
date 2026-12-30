@@ -15,5 +15,7 @@
 # ghcr.io/jitsi/jvb:stable-11248-2
 # ghcr.io/jitsi/jigasi:stable-11248-2
 # alphacep/kaldi-cn
-nginx:1.31.9
+# nginx:1.31.9
+--platform=linux/arm64 ubuntu:22.04
+
 
